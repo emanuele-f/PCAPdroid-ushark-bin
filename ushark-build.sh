@@ -39,7 +39,7 @@ LIBFFI_SHA256="31ff1fe32deaebfbb388727f32677bb254bf2a41382c51464c0b1837c9ee9828"
 FLEX_VERSION="2.6.4"
 FLEX_SHA256="e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995"
 WIRESHARK_TAG="v4.7.1-ushark"
-USHARK_TAG="pcapdroid-v4.7.1"
+USHARK_TAG="pcapdroid-v4.7.1-1"
 
 function usage {
   echo "Usage: `basename $0` [args]"
